@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fighter card widget demo</title>
+  </head>
+  <body style="font-family: system-ui, sans-serif">
+    <h1>A plain HTML page (no Vue here)</h1>
+    <p>Click a fighter.</p>
+
+    <div id="cards">
+      <fighter-card fighter-id="1"></fighter-card>
+      <fighter-card fighter-id="2"></fighter-card>
+      <fighter-card fighter-id="3"></fighter-card>
+    </div>
+
+    <p id="result" role="status">Nothing selected yet.</p>
+
+    <!-- Build it first: npm run build:widget -->
+    <script src="./dist-widget/fighter-card.js"></script>
+    <script>
+      document.getElementById('cards').addEventListener('fighter-select', (event) => {
+        const fighter = event.detail
+        document.getElementById('result').textContent =
+          `You selected ${fighter.name} (${fighter.race}), ki ${fighter.ki}`
+      })
+    </script>
+  </body>
+</html>

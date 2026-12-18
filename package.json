@@ -1,0 +1,32 @@
+{
+  "name": "scouter",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "test": "vitest run",
+    "build:widget": "vue-tsc -b && vite build -c vite.widget.config.ts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "@vue/tsconfig": "^0.9.1",
+    "jsdom": "^31.3.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  },
+  "overrides": {
+    "glob": "^15.0.5",
+    "minimatch": "^11.0.13"
+  }
+}

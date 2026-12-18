@@ -1,0 +1,22 @@
+/* Colors and base styles used by the whole app. */
+:root {
+  --bg: #07130d;
+  --panel: #0d2117;
+  --line: #1f5a3a;
+  --accent: #5dfc9a;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #e6fff0;
+  font-family: system-ui, sans-serif;
+}
+button {
+  padding: 8px 16px;
+  font: inherit;
+  cursor: pointer;
+}
