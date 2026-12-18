@@ -37,7 +37,7 @@ function submit() {
   </p>
 
   <p v-else-if="members.length >= MAX_SIZE">
-    Your squad is full. <RouterLink to="/squad">Remove someone</RouterLink> first.
+    Your squad is full. <RouterLink to="/squad">Remove fighter</RouterLink> first. To add this fighter in your squad.
   </p>
 
   <!-- .prevent stops the page from reloading on submit. -->
